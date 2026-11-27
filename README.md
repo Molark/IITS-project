@@ -11,6 +11,11 @@
 [Матрица доступа](./docs/security/access-and-audit.md)
 [Стратегия качества](./docs/quality/quality-strategy.md), [каталог E2E](./docs/quality/e2e-catalog.md), [тестовые данные](./docs/quality/test-data.md)
 
+## Модуль №4
+[Трёхлетний TCO](./docs/tco-3-year.md) \
+[Cost-to-Serve](./docs/cost-to-serve.md) \
+[Capacity plan](./docs/capacity-plan.md) 
+
 
 
 ## Команда и Роли 
