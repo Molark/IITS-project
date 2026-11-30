@@ -14,7 +14,8 @@
 ## Модуль №4
 [Трёхлетний TCO](./docs/tco-3-year.md) \
 [Cost-to-Serve](./docs/cost-to-serve.md) \
-[Capacity plan](./docs/capacity-plan.md) 
+[Capacity plan](./docs/capacity-plan.md) \
+[Migration Plan: перенос с WMS ПВЗ](./docs/migration/migration-plan.md), [ADR-009](./docs/adr/ADR-009-wms-migration-strangler.md), [Runbook отката](./docs/runbooks/runbook-migration-rollback.md), [двойные расходы миграции](./docs/migration/migration-tco.md)
 
 
 
